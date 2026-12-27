@@ -1,0 +1,9 @@
+{
+  "rules": {
+    "ssh_bruteforce":             {"enabled": true, "severity": "high",     "threshold": 5, "window_minutes": 10},
+    "ssh_user_probing":           {"enabled": true, "severity": "medium",   "threshold": 4, "window_minutes": 10},
+    "ssh_success_after_failures": {"enabled": true, "severity": "critical", "threshold": 3, "window_minutes": 30},
+    "ssh_off_hours":              {"enabled": true, "severity": "medium",   "start_hour": 7, "end_hour": 20},
+    "ssh_new_source_ip":          {"enabled": true, "severity": "low"}
+  }
+}

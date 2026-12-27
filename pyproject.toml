@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "auditcsr"
+version = "1.0.0"
+description = "AuditCSR — mini plateforme de supervision de sécurité pour petit réseau / lab (détection SSH, inventaire réseau, durcissement Linux, dashboard)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Moadh EL KAMEL" }]
+keywords = ["soc", "siem", "cybersecurite", "ssh", "detection", "reseaux", "linux"]
+# Zéro dépendance externe : bibliothèque standard Python uniquement.
+dependencies = []
+
+[project.scripts]
+auditcsr = "auditcsr.cli:main"
+
+[tool.setuptools]
+packages = ["auditcsr"]
